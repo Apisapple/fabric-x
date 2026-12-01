@@ -8,20 +8,20 @@ module github.com/hyperledger/fabric-x
 go 1.27.3
 
 tool (
-	github.com/hyperledger/fabric-x-common/cmd/configtxgen
-	github.com/hyperledger/fabric-x-common/cmd/cryptogen
+	github.com/Chaguar/common/cmd/configtxgen
+	github.com/Chaguar/common/cmd/cryptogen
 	gotest.tools/gotestsum
 )
 
 require (
+	github.com/Chaguar/committer v1.0.8
+	github.com/Chaguar/common v0.2.15
+	github.com/Chaguar/orderer v1.0.11
 	github.com/alecthomas/kingpin/v2 v2.4.0
 	github.com/cockroachdb/errors v1.14.0
 	github.com/gorilla/handlers v1.5.2
 	github.com/hyperledger/fabric-lib-go v1.1.5
 	github.com/hyperledger/fabric-protos-go-apiv2 v0.3.7
-	github.com/hyperledger/fabric-x-committer v1.0.7
-	github.com/hyperledger/fabric-x-common v0.2.12
-	github.com/hyperledger/fabric-x-orderer v1.0.10
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
@@ -39,8 +39,8 @@ require (
 	github.com/Azure/go-ansiterm v0.0.0-20250102033503-faa5f7b0171c // indirect
 	github.com/DataDog/zstd v1.5.7 // indirect
 	github.com/DefangLabs/secret-detector v0.0.0-20260916192156-3e28d7ed64df // indirect
-	github.com/IBM/idemix v0.3.1 // indirect
-	github.com/IBM/mathlib v0.3.2 // indirect
+	github.com/IBM/idemix v0.4.0 // indirect
+	github.com/IBM/mathlib v0.4.0 // indirect
 	github.com/Microsoft/go-winio v0.6.3-0.20251027160822-ad3df93bed29 // indirect
 	github.com/RaduBerinde/axisds v0.1.0 // indirect
 	github.com/RaduBerinde/btreemap v0.0.0-20250419174037-3d62b7205d54 // indirect
@@ -167,7 +167,6 @@ require (
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
-	github.com/syndtr/goleveldb v1.0.1-0.20220721030215-126854af5e6d // indirect
 	github.com/tilt-dev/fsnotify v1.4.8-0.20220602155310-fff9c274a375 // indirect
 	github.com/tklauser/go-sysconf v0.4.0 // indirect
 	github.com/tklauser/numcpus v0.12.0 // indirect

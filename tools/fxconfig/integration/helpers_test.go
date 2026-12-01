@@ -18,7 +18,8 @@ import (
 	"github.com/testcontainers/testcontainers-go"
 	"github.com/testcontainers/testcontainers-go/wait"
 
-	fmsp "github.com/hyperledger/fabric-x-common/msp"
+	fmsp "github.com/Chaguar/common/msp"
+
 	"github.com/hyperledger/fabric-x/tools/fxconfig/internal/adapters"
 	"github.com/hyperledger/fabric-x/tools/fxconfig/internal/app"
 	cli "github.com/hyperledger/fabric-x/tools/fxconfig/internal/cli/v1"
@@ -35,7 +36,7 @@ const (
 	queryServicePort = "7001"
 	channelID        = "mychannel"
 
-	testContainerImg = "ghcr.io/hyperledger/fabric-x-committer-test-node:1.0.6"
+	testContainerImg = "ghcr.io/chaguar/committer-test-node:1.0.8"
 )
 
 // setupSingleOrgAdmin spawns a committer test container with a single org admin lifecycle policy
